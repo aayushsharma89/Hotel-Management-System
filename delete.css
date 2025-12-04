@@ -1,0 +1,30 @@
+body{
+    background-color: blanchedalmond;
+}
+.edit{
+    width: 500px;
+    height: 550px;
+    background-color: lightyellow;
+    border: 2px solid black;
+    border-radius: 10px;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 20px;
+}
+h1{
+    text-align: center;
+}
+#btn{
+    margin-left:180px;;
+}
+.rent{
+    width: 350px;
+    height: 300px;
+    background-color:lightgrey;
+    border: 2px solid black;
+    border-radius: 10px;
+    margin-left: auto;
+    margin-right: auto;
+    padding-top: 10px;
+    padding-left: 15px;
+}
